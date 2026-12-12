@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Learning Academy – Learn HTML from Beginner to Page Creator</title>
+    <meta name="description"
+        content="HTML Learning Academy, taught by Ahmed Anter Elsayed: a free course teaching HTML5 from first principles, with lessons, exercises and projects.">
+    <meta name="author" content="Ahmed Anter Elsayed">
+</head>
+
+<body>
+    <header>
+        <h1>HTML Learning Academy</h1>
+        <p>Learn HTML deeply, not by memorizing tags. Founded and taught by Ahmed Anter Elsayed, Alexandria, Egypt.</p>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#lessons">Lessons</a></li>
+                <li><a href="#practice">Practice</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+                <li><a href="#instructor">Instructor</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+
+        <section id="home">
+            <h2>Welcome</h2>
+            <p>Welcome to HTML Learning Academy. This course takes you from absolute beginner to a confident creator of
+                complete, meaningful and accessible web pages. This very site is written with HTML only, so every page
+                you read is also an example of what you will learn.</p>
+            <h3>What is HTML?</h3>
+            <p><strong>HTML (HyperText Markup Language)</strong> is the language that describes the <em>structure and
+                    meaning</em> of content on the web. It is made of <dfn>elements</dfn>: a start tag, content, and an
+                end tag. Browsers read these elements and display headings, paragraphs, links, images, forms and more.
+            </p>
+            <h3>By the end you will be able to</h3>
+            <ul>
+                <li>Explain what each element means and why you would choose it.</li>
+                <li>Write a valid HTML5 document from scratch.</li>
+                <li>Build links, images, lists, tables and forms.</li>
+                <li>Use semantic landmarks and accessibility practices.</li>
+                <li>Practice and debug independently.</li>
+            </ul>
+            <p>Start with the <a href="#roadmap">roadmap</a>, go to the <a href="#lessons">lessons</a>, or jump to the
+                <a href="#projects">projects</a>.</p>
+        </section>
+
+        <section id="roadmap">
+            <h2>Learning Roadmap</h2>
+            <ol>
+                <li><a href="#l1">HTML Fundamentals</a></li>
+                <li><a href="#l2">Document Structure</a></li>
+                <li><a href="#l3">Headings and Paragraphs</a></li>
+                <li><a href="#l4">Text Formatting and Meaning</a></li>
+                <li><a href="#l5">Hyperlinks and Navigation</a></li>
+                <li><a href="#l6">Images and Alternative Text</a></li>
+                <li><a href="#l7">Ordered and Unordered Lists</a></li>
+                <li><a href="#l8">Tables and Structured Data</a></li>
+                <li><a href="#l9">HTML Forms and Input Elements</a></li>
+                <li><a href="#l10">Semantic HTML5</a></li>
+                <li><a href="#l11">Accessibility Fundamentals</a></li>
+                <li><a href="#l12">Audio and Video</a></li>
+                <li><a href="#l13">Embedded Content and Iframes</a></li>
+                <li><a href="#l14">Metadata and SEO Fundamentals</a></li>
+                <li><a href="#l15">Complete HTML Projects</a></li>
+            </ol>
+        </section>
+
+        <section id="lessons">
+            <h2>Lessons</h2>
+
+            <article id="l1">
+                <h3>Lesson 1: HTML Fundamentals</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Define element, tag, attribute and content.</li>
+                    <li>Distinguish container elements from void elements.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>An element has a <em>name</em> that tells the browser what the content <em>is</em>. A paragraph is a
+                    paragraph because you marked it with <code>p</code>, not because of how it looks. Attributes add
+                    extra information inside the start tag. Some elements, like <code>img</code> and <code>br</code>,
+                    are void: they have no content and no end tag.</p>
+                <h4>Syntax</h4>
+                <pre><code>&lt;tagname attribute="value"&gt;Content&lt;/tagname&gt;</code></pre>
+                <h4>Complete example</h4>
+                <pre><code>&lt;p lang="en"&gt;HTML describes &lt;strong&gt;meaning&lt;/strong&gt;.&lt;/p&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>lang</code> declares the language; <code>id</code> gives a unique name usable as a link target;
+                    <code>title</code> adds advisory text.</p>
+                <h4>Expected output</h4>
+                <p>One line of text with the word "meaning" shown in bold.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Forgetting the end tag.</li>
+                    <li>Overlapping tags: <code>&lt;b&gt;&lt;i&gt;text&lt;/b&gt;&lt;/i&gt;</code> must be closed in
+                        reverse order.</li>
+                    <li>Missing quotes around attribute values.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Every web page, email template and web application interface starts from these rules.</p>
+                <h4>Exercise</h4>
+                <p>Write a paragraph about your city with <code>lang="en"</code> and one important word marked up.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>What is the difference between a tag and an element?</li>
+                    <li>Why is <code>img</code> called a void element?</li>
+                </ol>
+            </article>
+
+            <article id="l2">
+                <h3>Lesson 2: Document Structure</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Write the skeleton of every HTML5 page.</li>
+                    <li>Explain the role of <code>head</code> versus <code>body</code>.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>The <code>head</code> holds information <em>about</em> the page (title, character set). The
+                    <code>body</code> holds what visitors see. The doctype tells the browser to use modern standards
+                    mode.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;My First Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello&lt;/h1&gt;
+  &lt;p&gt;My first page.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>lang</code> on <code>html</code> helps screen readers pronounce text;
+                    <code>charset="utf-8"</code> prevents garbled characters.</p>
+                <h4>Expected output</h4>
+                <p>The browser tab shows "My First Page"; the window shows a large "Hello" and a paragraph.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Putting visible content in <code>head</code>.</li>
+                    <li>Omitting <code>title</code>, which hurts tabs, bookmarks and search results.</li>
+                    <li>Saving the file as <code>.txt</code> instead of <code>.html</code>.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>This skeleton is the starting point of every project in this academy.</p>
+                <h4>Exercise</h4>
+                <p>Create <code>index.html</code> with a title, an <code>h1</code> and two paragraphs.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Which part of the page appears in the browser tab?</li>
+                    <li>Why declare <code>lang</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l3">
+                <h3>Lesson 3: Headings and Paragraphs</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Use <code>h1</code> to <code>h6</code> to build an outline.</li>
+                    <li>Separate ideas into paragraphs.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Headings are a table of contents, not font sizes. Use one <code>h1</code> for the page topic,
+                    <code>h2</code> for main sections, and <code>h3</code> for subsections, never skipping levels.
+                    Browsers collapse extra spaces and line breaks, so use <code>p</code> for paragraphs and
+                    <code>br</code> only for true line breaks such as addresses.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;h1&gt;Egypt&lt;/h1&gt;
+&lt;h2&gt;Geography&lt;/h2&gt;
+&lt;h3&gt;The Nile&lt;/h3&gt;
+&lt;h4&gt;Delta&lt;/h4&gt;
+&lt;h5&gt;Branches&lt;/h5&gt;
+&lt;h6&gt;Rosetta&lt;/h6&gt;
+&lt;p&gt;Egypt lies in north-east Africa.&lt;/p&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p>Add <code>id</code> to a heading to make it a link target.</p>
+                <h4>Expected output</h4>
+                <p>Six headings, each progressively smaller, then a paragraph.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Choosing <code>h3</code> because it "looks right".</li>
+                    <li>Using several <code>&lt;br&gt;</code> tags to create space instead of paragraphs.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Search engines and screen reader users navigate by headings.</p>
+                <h4>Exercise</h4>
+                <p>Outline a school subject with one <code>h1</code>, three <code>h2</code> and two <code>h3</code>.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why should heading levels not be skipped?</li>
+                    <li>When is <code>br</code> appropriate?</li>
+                </ol>
+            </article>
+
+            <article id="l4">
+                <h3>Lesson 4: Text Formatting and Meaning</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Choose elements by meaning, not appearance.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Compare related elements: <code>strong</code> means serious importance, while <code>b</code> only
+                    draws attention. <code>em</code> means stress emphasis, while <code>i</code> marks an alternate
+                    voice such as a foreign term. Also learn <code>mark</code> (highlight), <code>code</code>,
+                    <code>abbr</code>, <code>blockquote</code>, <code>q</code>, <code>sub</code> and <code>sup</code>.
+                </p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;p&gt;&lt;strong&gt;Warning:&lt;/strong&gt; water is H&lt;sub&gt;2&lt;/sub&gt;O.
+The &lt;abbr title="World Wide Web"&gt;WWW&lt;/abbr&gt; began in 1989.&lt;/p&gt;
+&lt;blockquote cite="https://example.org"&gt;&lt;p&gt;Learning is a journey.&lt;/p&gt;&lt;/blockquote&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>title</code> on <code>abbr</code> gives the expansion; <code>cite</code> on
+                    <code>blockquote</code> gives the source URL.</p>
+                <h4>Expected output</h4>
+                <p>Bold warning, a subscript 2, an abbreviation with hover tooltip, and an indented quotation.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Using <code>blockquote</code> just to indent text.</li>
+                    <li>Using <code>strong</code> everywhere, which removes its meaning.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Scientific notation, legal warnings, quotations in articles.</p>
+                <h4>Exercise</h4>
+                <p>Write a sentence with one important word, one emphasized word and a chemical formula.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>How does <code>em</code> differ from <code>i</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l5">
+                <h3>Lesson 5: Hyperlinks and Navigation</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Create external, internal and in-page links.</li>
+                    <li>Write meaningful link text.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>The <code>a</code> element connects pages. Its <code>href</code> may be an absolute URL, a relative
+                    path, or a <code>#id</code> fragment. Group site links in a <code>nav</code> element.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;nav aria-label="Main"&gt;
+  &lt;a href="about.html"&gt;About&lt;/a&gt;
+  &lt;a href="#contact"&gt;Contact section&lt;/a&gt;
+  &lt;a href="https://developer.mozilla.org" target="_blank" rel="noopener"&gt;MDN Web Docs&lt;/a&gt;
+  &lt;a href="mailto:name@example.com"&gt;Email me&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>href</code> destination; <code>target="_blank"</code> opens a new tab (pair it with
+                    <code>rel="noopener"</code>); <code>download</code> offers a file.</p>
+                <h4>Expected output</h4>
+                <p>Four underlined links; the second scrolls to the element with <code>id="contact"</code>.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Link text such as "click here".</li>
+                    <li>Broken relative paths or wrong capitalization of file names.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Menus, tables of contents, footnotes, email links.</p>
+                <h4>Exercise</h4>
+                <p>Make a two-page mini site where each page links to the other.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why is "Read the course outline" better than "click here"?</li>
+                </ol>
+            </article>
+
+            <article id="l6">
+                <h3>Lesson 6: Images and Alternative Text</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Insert images with correct alternative text.</li>
+                    <li>Use <code>figure</code> and <code>figcaption</code>.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>The <code>alt</code> text replaces the image for people who cannot see it and appears if the file
+                    fails to load. Describe the purpose of the image. For purely decorative images use an empty
+                    <code>alt=""</code>.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;figure&gt;
+  &lt;img src="library.jpg" alt="Students reading at long wooden tables in a library" width="400" height="300"&gt;
+  &lt;figcaption&gt;The Library of Alexandria today.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>src</code> file path; <code>alt</code> text alternative; <code>width</code> and
+                    <code>height</code> reserve space; <code>loading="lazy"</code> defers offscreen images.</p>
+                <h4>Expected output</h4>
+                <p>The image with a caption below it (or the alt text if the file is missing).</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Omitting <code>alt</code>.</li>
+                    <li>Starting alt with "image of", which is redundant.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Product photos, charts, profile pictures.</p>
+                <h4>Exercise</h4>
+                <p>Write good alt text for a photo of the Mediterranean at sunset.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>When should <code>alt</code> be empty?</li>
+                </ol>
+            </article>
+
+            <article id="l7">
+                <h3>Lesson 7: Ordered and Unordered Lists</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Choose between <code>ul</code>, <code>ol</code> and <code>dl</code>; nest lists.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Use <code>ol</code> when order matters (steps), <code>ul</code> when it does not, and <code>dl</code>
+                    for term and description pairs. Only <code>li</code> may be a direct child of <code>ul</code> or
+                    <code>ol</code>; nest a new list inside an <code>li</code>.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;ol&gt;
+  &lt;li&gt;Boil water&lt;/li&gt;
+  &lt;li&gt;Add tea
+    &lt;ul&gt;&lt;li&gt;Black&lt;/li&gt;&lt;li&gt;Green&lt;/li&gt;&lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup language for the web&lt;/dd&gt;&lt;/dl&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>start</code> and <code>reversed</code> on <code>ol</code>; <code>type</code> changes numbering
+                    style.</p>
+                <h4>Expected output</h4>
+                <p>A numbered list with a bulleted sub-list, then a term with an indented definition.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Placing a nested <code>ul</code> directly inside <code>ul</code> rather than inside an
+                        <code>li</code>.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Menus, recipes, glossaries, instructions.</p>
+                <h4>Exercise</h4>
+                <p>Write a recipe with ordered steps and an unordered ingredient list.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why is a navigation menu usually a <code>ul</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l8">
+                <h3>Lesson 8: Tables and Structured Data</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Build accessible tables with caption, header and body sections.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Tables are for data with rows and columns, never for page layout. Use <code>th</code> for headers and
+                    <code>scope</code> to say whether a header labels a column or a row.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;table border="1"&gt;
+  &lt;caption&gt;Weekly Timetable&lt;/caption&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;Day&lt;/th&gt;&lt;th scope="col"&gt;Subject&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;th scope="row"&gt;Sunday&lt;/th&gt;&lt;td&gt;Mathematics&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;th scope="row"&gt;Monday&lt;/th&gt;&lt;td&gt;Physics&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>colspan</code> and <code>rowspan</code> merge cells; <code>scope</code> associates headers with
+                    data.</p>
+                <h4>Expected output</h4>
+                <table border="1">
+                    <caption>Weekly Timetable</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day</th>
+                            <th scope="col">Subject</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Sunday</th>
+                            <td>Mathematics</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Monday</th>
+                            <td>Physics</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Using <code>td</code> for headers.</li>
+                    <li>Using tables for layout.</li>
+                    <li>Rows with different numbers of cells.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Timetables, price lists, results, schedules.</p>
+                <h4>Exercise</h4>
+                <p>Create a three-column table of three of your favorite books.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>What does <code>scope="row"</code> tell assistive technology?</li>
+                </ol>
+            </article>
+
+            <article id="l9">
+                <h3>Lesson 9: HTML Forms and Input Elements</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Build a form with labelled controls of several types.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>A <code>form</code> collects data. Each control needs a <code>label</code> connected by matching
+                    <code>for</code> and <code>id</code>; the <code>name</code> attribute is the key submitted with the
+                    data. Group related controls in <code>fieldset</code> with a <code>legend</code>.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="n"&gt;Name&lt;/label&gt;
+  &lt;input id="n" name="name" type="text" required&gt;
+  &lt;label for="e"&gt;Email&lt;/label&gt;
+  &lt;input id="e" name="email" type="email"&gt;
+  &lt;label for="c"&gt;Course&lt;/label&gt;
+  &lt;select id="c" name="course"&gt;&lt;option&gt;HTML&lt;/option&gt;&lt;option&gt;Math&lt;/option&gt;&lt;/select&gt;
+  &lt;label for="m"&gt;Message&lt;/label&gt;
+  &lt;textarea id="m" name="msg" rows="3"&gt;&lt;/textarea&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>type</code> (text, email, password, number, date, checkbox, radio), <code>required</code>,
+                    <code>placeholder</code>, <code>min</code>/<code>max</code>, <code>autocomplete</code>.</p>
+                <h4>Expected output</h4>
+                <p>Labelled fields; clicking a label focuses its control; the browser blocks empty required fields.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Using <code>placeholder</code> instead of a label.</li>
+                    <li>Missing <code>name</code>, so the value is never sent.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Contact pages, sign-ups, surveys, search boxes.</p>
+                <h4>Exercise</h4>
+                <p>Build a registration form with name, email, birth date and a radio group.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>How does <code>for</code> connect to <code>id</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l10">
+                <h3>Lesson 10: Semantic HTML5</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Use landmark elements instead of anonymous containers.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p><code>header</code> introduces, <code>nav</code> holds navigation, <code>main</code> is the unique
+                    main content, <code>section</code> is a themed group with a heading, <code>article</code> is
+                    self-contained, <code>aside</code> is tangential, and <code>footer</code> closes. Compare: use
+                    <code>article</code> if it makes sense on its own (a blog post); use <code>section</code> if it is
+                    just a part of something larger.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;body&gt;
+  &lt;header&gt;&lt;h1&gt;Blog&lt;/h1&gt;&lt;nav&gt;...&lt;/nav&gt;&lt;/header&gt;
+  &lt;main&gt;
+    &lt;article&gt;&lt;h2&gt;Post&lt;/h2&gt;&lt;p&gt;...&lt;/p&gt;&lt;/article&gt;
+    &lt;aside&gt;&lt;h2&gt;Related&lt;/h2&gt;&lt;/aside&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;&lt;p&gt;Copyright&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>aria-label</code> distinguishes multiple <code>nav</code> landmarks.</p>
+                <h4>Expected output</h4>
+                <p>Visually plain, but screen readers can jump between landmarks.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>More than one <code>main</code>.</li>
+                    <li>A <code>section</code> without a heading.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Blogs, news sites, documentation.</p>
+                <h4>Exercise</h4>
+                <p>Restructure a page of plain paragraphs into landmarks.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>When is <code>article</code> better than <code>section</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l11">
+                <h3>Lesson 11: Accessibility Fundamentals</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Apply core accessibility practices to any page. See the full <a
+                            href="#accessibility">accessibility section</a>.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Accessible HTML works for people using screen readers, keyboards, voice control or magnification.
+                    Native elements give you most of this for free; ARIA should only fill gaps that native HTML cannot.
+                </p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;a href="#main" &gt;Skip to main content&lt;/a&gt;
+&lt;main id="main"&gt;
+  &lt;button type="button"&gt;Open menu&lt;/button&gt;
+&lt;/main&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>lang</code>, <code>alt</code>, <code>for</code>, <code>scope</code>, <code>aria-label</code>,
+                    <code>tabindex</code> (use sparingly).</p>
+                <h4>Expected output</h4>
+                <p>Pressing Tab reaches the skip link first, then the button.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>A clickable <code>div</code> instead of a <code>button</code>.</li>
+                    <li>Conveying information by color alone.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Public services, education and any site meant for everyone.</p>
+                <h4>Exercise</h4>
+                <p>Navigate one of your pages using only the Tab key and note problems.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why prefer <code>button</code> over a clickable <code>div</code>?</li>
+                </ol>
+            </article>
+
+            <article id="l12">
+                <h3>Lesson 12: Audio and Video</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Embed media with controls, fallbacks and captions.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>The <code>audio</code> and <code>video</code> elements play media natively. Offer several
+                    <code>source</code> formats, and a <code>track</code> for captions so content is accessible.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;video controls width="480" poster="cover.jpg"&gt;
+  &lt;source src="lesson.mp4" type="video/mp4"&gt;
+  &lt;track kind="captions" src="lesson.vtt" srclang="en" label="English"&gt;
+  Your browser does not support video.
+&lt;/video&gt;
+&lt;audio controls src="talk.mp3"&gt;&lt;/audio&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>controls</code>, <code>poster</code>, <code>preload</code>, <code>loop</code>,
+                    <code>muted</code>; avoid <code>autoplay</code> with sound.</p>
+                <h4>Expected output</h4>
+                <p>A player with play, pause and volume controls (when the media files exist).</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Forgetting <code>controls</code>, so nothing is visible.</li>
+                    <li>No captions for spoken content.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Lectures, podcasts, tutorials.</p>
+                <h4>Exercise</h4>
+                <p>Add an audio player with a text transcript below it.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why provide multiple <code>source</code> elements?</li>
+                </ol>
+            </article>
+
+            <article id="l13">
+                <h3>Lesson 13: Embedded Content and Iframes</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Embed external pages safely and accessibly.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>An <code>iframe</code> shows another page inside yours (maps, videos, documents). Always give it a
+                    descriptive <code>title</code>, and use <code>sandbox</code> for content you do not fully trust.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;iframe src="https://www.openstreetmap.org/export/embed.html"
+  title="Map of Alexandria" width="500" height="300" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>src</code>, <code>title</code>, <code>sandbox</code>, <code>loading</code>, <code>allow</code>.
+                </p>
+                <h4>Expected output</h4>
+                <p>A framed window showing the external page.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Missing <code>title</code>.</li>
+                    <li>Embedding sites that forbid framing, which appear blank.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Maps on contact pages, embedded videos, PDF viewers.</p>
+                <h4>Exercise</h4>
+                <p>Embed a map on a "Find us" page with a text address beside it.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Why does an iframe need a title?</li>
+                </ol>
+            </article>
+
+            <article id="l14">
+                <h3>Lesson 14: Metadata and SEO Fundamentals</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Write useful head metadata.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Metadata helps browsers and search engines understand your page. The <code>title</code> is the
+                    strongest on-page signal; the description often appears in search results. Good headings and clear
+                    link text also support SEO.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;HTML Course | Academy&lt;/title&gt;
+  &lt;meta name="description" content="Learn HTML step by step."&gt;
+  &lt;link rel="canonical" href="https://example.org/"&gt;
+&lt;/head&gt;</code></pre>
+                <h4>Important attributes</h4>
+                <p><code>name</code>/<code>content</code> pairs, <code>rel</code> and <code>href</code> on
+                    <code>link</code>.</p>
+                <h4>Expected output</h4>
+                <p>Nothing visible in the page; the tab title changes and search engines gain context.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Identical titles on every page.</li>
+                    <li>Keyword stuffing.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Discoverability and correct display on phones.</p>
+                <h4>Exercise</h4>
+                <p>Write a unique title and description for each page of your mini site.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>What does the viewport meta tag do?</li>
+                </ol>
+            </article>
+
+            <article id="l15">
+                <h3>Lesson 15: Complete HTML Projects</h3>
+                <h4>Learning objectives</h4>
+                <ul>
+                    <li>Combine every skill into finished pages. See the <a href="#projects">projects</a>.</li>
+                </ul>
+                <h4>Explanation</h4>
+                <p>Plan first: list your content, sketch the heading outline, choose landmarks, then write, validate and
+                    review.</p>
+                <h4>Complete example</h4>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;title&gt;About Me&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;&lt;h1&gt;Sara Ali&lt;/h1&gt;&lt;/header&gt;
+&lt;main&gt;&lt;section&gt;&lt;h2&gt;Hobbies&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Reading&lt;/li&gt;&lt;li&gt;Chess&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;&lt;/main&gt;
+&lt;footer&gt;&lt;p&gt;Contact: sara@example.com&lt;/p&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                <h4>Expected output</h4>
+                <p>A name heading, a "Hobbies" list and a footer line.</p>
+                <h4>Common mistakes</h4>
+                <ul>
+                    <li>Starting to code before planning the structure.</li>
+                </ul>
+                <h4>Practical applications</h4>
+                <p>Portfolios and personal sites you can publish on GitHub Pages.</p>
+                <h4>Exercise</h4>
+                <p>Complete Project 1 below.</p>
+                <h4>Review questions</h4>
+                <ol>
+                    <li>Which landmarks does your page need?</li>
+                </ol>
+            </article>
+        </section>
+
+        <section id="practice">
+            <h2>Practice and Exercises</h2>
+            <p>Try each answer yourself before opening it.</p>
+
+            <h3>Beginner</h3>
+            <ol>
+                <li>Which element holds the visible page content?
+                    <details>
+                        <summary>Show answer</summary>
+                        <p>The <code>body</code> element.</p>
+                    </details>
+                </li>
+                <li>Write the HTML for a level-two heading "Contact".
+                    <details>
+                        <summary>Show answer</summary>
+                        <pre><code>&lt;h2&gt;Contact&lt;/h2&gt;</code></pre>
+                    </details>
+                </li>
+                <li>What is wrong with <code>&lt;img src="a.jpg"&gt;</code>?
+                    <details>
+                        <summary>Show answer</summary>
+                        <p>It has no <code>alt</code> attribute, so non-visual users get no description.</p>
+                    </details>
+                </li>
+            </ol>
+
+            <h3>Intermediate</h3>
+            <ol>
+                <li>Create a page with a header, a navigation list of three links, and a main section containing an
+                    article.
+                    <details>
+                        <summary>Show answer</summary>
+                        <pre><code>&lt;header&gt;&lt;h1&gt;Site&lt;/h1&gt;
+&lt;nav&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="#a"&gt;A&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#b"&gt;B&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="#c"&gt;C&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;&lt;/header&gt;
+&lt;main&gt;&lt;article&gt;&lt;h2&gt;Title&lt;/h2&gt;&lt;p&gt;Text.&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;</code></pre>
+                    </details>
+                </li>
+                <li>Explain why a table is the wrong tool for page layout.
+                    <details>
+                        <summary>Show answer</summary>
+                        <p>Tables express relationships in data. Using them for layout misleads screen readers, which
+                            announce rows and columns that carry no data meaning.</p>
+                    </details>
+                </li>
+            </ol>
+
+            <h3>Advanced</h3>
+            <ol>
+                <li>Build a complete document with a skip link, landmarks, an image with a caption, a captioned table
+                    and a labelled form. Check that heading levels never skip.
+                    <details>
+                        <summary>Show answer</summary>
+                        <p>A correct solution has: <code>lang</code> on <code>html</code>; a skip link to
+                            <code>#main</code>; <code>header</code>, <code>nav</code>, <code>main id="main"</code>,
+                            <code>footer</code>; <code>figure</code> with <code>img alt</code> and
+                            <code>figcaption</code>; a table with <code>caption</code>, <code>thead</code>,
+                            <code>tbody</code> and <code>th scope</code>; and a form whose every control has a matching
+                            <code>label for</code>.</p>
+                    </details>
+                </li>
+                <li>A colleague's page uses only <code>div</code> elements. Describe how you would improve it.
+                    <details>
+                        <summary>Show answer</summary>
+                        <p>Replace divs with the element that matches each role (landmarks, headings, lists, buttons),
+                            then confirm that the outline reads sensibly with all styling ignored.</p>
+                    </details>
+                </li>
+            </ol>
+        </section>
+
+        <section id="projects">
+            <h2>Guided Projects</h2>
+
+            <article>
+                <h3>Project 1: Personal Introduction Page</h3>
+                <p><strong>Requirements:</strong> a title, an <code>h1</code> with your name, two paragraphs about you,
+                    a list of hobbies, and one link.</p>
+                <ul>
+                    <li>[ ] Valid skeleton with <code>lang</code></li>
+                    <li>[ ] Logical headings</li>
+                    <li>[ ] At least one list and one meaningful link</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 2: Student Profile</h3>
+                <p><strong>Requirements:</strong> photo with alt text, a definition list of facts, and a table of
+                    subjects and grades.</p>
+                <ul>
+                    <li>[ ] <code>figure</code> with <code>figcaption</code></li>
+                    <li>[ ] <code>dl</code> used correctly</li>
+                    <li>[ ] Table with <code>caption</code> and <code>th</code></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 3: Educational Resource Page</h3>
+                <p><strong>Requirements:</strong> an article about a topic with sections, a quotation, an ordered study
+                    plan, and links to three resources.</p>
+                <ul>
+                    <li>[ ] <code>article</code> with <code>section</code> headings</li>
+                    <li>[ ] <code>blockquote</code> with source</li>
+                    <li>[ ] Descriptive link text</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 4: School Timetable</h3>
+                <p><strong>Requirements:</strong> a weekly table with row and column headers and a merged break cell.
+                </p>
+                <ul>
+                    <li>[ ] <code>thead</code> and <code>tbody</code></li>
+                    <li>[ ] <code>scope</code> on every header</li>
+                    <li>[ ] One <code>colspan</code> or <code>rowspan</code></li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 5: Contact Form</h3>
+                <p><strong>Requirements:</strong> name, email, subject menu, message, and a consent checkbox.</p>
+                <ul>
+                    <li>[ ] Every control labelled</li>
+                    <li>[ ] Appropriate <code>type</code> values</li>
+                    <li>[ ] <code>fieldset</code> and <code>legend</code> for grouped options</li>
+                    <li>[ ] Required fields marked</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 6: Personal Portfolio</h3>
+                <p><strong>Requirements:</strong> header with navigation, an about section, a projects list, and a
+                    contact section with email link.</p>
+                <ul>
+                    <li>[ ] Landmarks used</li>
+                    <li>[ ] In-page navigation links</li>
+                    <li>[ ] Metadata description</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Project 7: Complete Educational Website</h3>
+                <p><strong>Requirements:</strong> a multi-section site with navigation, lessons, a quiz section using
+                    <code>details</code>, a table, a form, and media with captions or transcripts.</p>
+                <ul>
+                    <li>[ ] Skip link and landmarks</li>
+                    <li>[ ] Unique title and description per page</li>
+                    <li>[ ] All images have appropriate alt text</li>
+                    <li>[ ] Passes a keyboard-only walkthrough</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="accessibility">
+            <h2>Accessibility</h2>
+            <p><strong>Why it matters:</strong> millions of people use assistive technology, and accessible pages are
+                also easier to use for everyone, rank better, and are often legally required.</p>
+            <ul>
+                <li><strong>Semantic landmarks:</strong> <code>header</code>, <code>nav</code>, <code>main</code>,
+                    <code>aside</code>, <code>footer</code> let users jump around.</li>
+                <li><strong>Heading hierarchy:</strong> one <code>h1</code>, no skipped levels.</li>
+                <li><strong>Meaningful link text:</strong> it should make sense out of context.</li>
+                <li><strong>Alternative image text:</strong> describe purpose; use <code>alt=""</code> for decoration.
+                </li>
+                <li><strong>Form labels:</strong> every control needs a <code>label</code>.</li>
+                <li><strong>Table headers:</strong> <code>th</code> with <code>scope</code> and a <code>caption</code>.
+                </li>
+                <li><strong>Keyboard accessibility:</strong> links and buttons must work with Tab and Enter.</li>
+                <li><strong>Language:</strong> <code>lang</code> on <code>html</code>, and on any passage in another
+                    language.</li>
+            </ul>
+        </section>
+
+        <section id="instructor">
+            <h2>About the Instructor</h2>
+            <p><strong>Ahmed Anter Elsayed</strong> is an educator and developer based in Alexandria, Egypt.</p>
+            <ul>
+                <li>Graduate in Mathematics and Physics.</li>
+                <li>Experienced mathematics and programming educator.</li>
+                <li>Founder of Elmanasah Academy.</li>
+            </ul>
+            <h3>Teaching Philosophy</h3>
+            <p><strong>Learn → Try → Practice → Feedback → Improve → Iterate.</strong></p>
+            <p>The goal is understanding, independence and practical competence: you should be able to build and fix
+                pages without copying them.</p>
+        </section>
+
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; HTML Learning Academy. Taught by Ahmed Anter Elsayed, Alexandria, Egypt.</p>
+        <p><a href="#home">Back to top</a></p>
+    </footer>
+</body>
+
+</html>
